@@ -164,6 +164,3 @@ WHERE RANKS <= 5;
 - Layoffs peaked during specific economic downturn periods
 - Technology and Crypto industries were among the most impacted
 - A small number of companies accounted for a major share of global layoffs
-Certain countries experienced disproportionately high workforce reductions
-
-Rolling trend analysis revealed prolonged layoff phases rather than isolated events
